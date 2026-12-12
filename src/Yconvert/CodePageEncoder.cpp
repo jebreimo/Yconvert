@@ -8,6 +8,7 @@
 #include "CodePageEncoder.hpp"
 
 #include <algorithm>
+#include <iterator>
 #include <optional>
 #include <ostream>
 #include "Yconvert/ConversionException.hpp"

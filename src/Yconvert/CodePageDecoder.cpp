@@ -7,6 +7,8 @@
 //****************************************************************************
 #include "CodePageDecoder.hpp"
 
+#include <algorithm>
+
 namespace Yconvert
 {
     CodePageDecoder::CodePageDecoder(Encoding encoding,

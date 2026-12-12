@@ -3,3 +3,5 @@ cmake-build-*/
 venv/
 __pycache__/
 .DS_Store
+build/
+CMakeUserPresets.json
